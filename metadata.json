@@ -1,0 +1,6 @@
+{
+  "name": "Casa Do Xamã",
+  "description": "Catálogo artesanal e holístico de incensos, velas aromáticas e aromatizadores imantados, defumados, musicalizados e energizados individualmente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
